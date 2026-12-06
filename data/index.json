@@ -1,6 +1,15 @@
 {
   "versions": [
     {
+      "date": "2026-12-07",
+      "file": "tkb/2026-12-07.json",
+      "label": "LẦN 6",
+      "note": "",
+      "source": "TKB_2026_2027_V46_07-12-2026 (2).xlsx",
+      "uploaded": "2026-12-06T12:47:20.950Z",
+      "xlsx": "xlsx/2026-12-07.xlsx"
+    },
+    {
       "date": "2026-11-16",
       "file": "tkb/2026-11-16.json",
       "label": "LẦN 7",
