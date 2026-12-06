@@ -40,6 +40,15 @@
       "note": "",
       "source": "TKB_2026_2027_V46_DAY_DU.xlsx",
       "uploaded": "2026-12-06T12:35:45.441Z"
+    },
+    {
+      "date": "2026-06-12",
+      "file": "tkb/2026-06-12.json",
+      "label": "LẦN 6",
+      "note": "",
+      "source": "TKB_2026_2027_V46_DAY_DU.xlsx",
+      "uploaded": "2026-12-06T12:38:32.372Z",
+      "xlsx": "xlsx/2026-06-12.xlsx"
     }
   ]
 }
